@@ -1,12 +1,13 @@
 ## Now
-Phase 0: the template is forked, nothing started yet. Next step: choose a project in projects/ and start Phase 1 (brainstorm) with the AI.
+Phase 1 (Brainstorm): brainstorm note, OPEN_QUESTIONS and PRD v0.1 are written; design direction B (night premium) is chosen.
+Next step: the developer reviews PRD v0.1, then start Phase 2 (research: Tashkent City Mall site, floor-map approaches, stack).
 
 ## Open
-- [ ] Choose a project (projects/SUGGESTED_PROJECTS.md)
-- [ ] Phase 1: brainstorm with AI (guide/01-brainstorm.md)
+- [ ] Review PRD v0.1 and OPEN_QUESTIONS with the developer
+- [ ] Phase 2: research into docs/RESEARCH.md
 
 ## Phases
-- [ ] 1. Brainstorm: docs/brainstorm/, docs/OPEN_QUESTIONS.md, docs/PRD.md v1
+- [ ] 1. Brainstorm: finish after the developer reviews PRD v0.1
 - [ ] 2. Research: docs/RESEARCH.md (similar products, tools, stack, with sources)
 - [ ] 3. Planning: detailed PRD, docs/ARCHITECTURE.md, docs/STAGES.md, docs/decisions.md, project README
 - [ ] 4. Build: stage by stage, VERSION + CHANGELOG + git tag per stage
